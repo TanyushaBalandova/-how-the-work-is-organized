@@ -1,0 +1,317 @@
+/* Шрифты */
+@font-face {
+    font-family: "Ony One";
+    src: url("../fonts/ONYOne-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Ony One";
+    src: url("../fonts/ONYOne-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: 'Ony One', sans-serif;
+    font-weight: 400;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* БЛОК «КАК УСТРОЕНА РАБОТА» */
+.work {
+    padding: 40px 0;
+    font-size: 18px;
+}
+
+/* Содержимое блока: две колонки */
+.work__container {
+    display: flex;
+    justify-content: space-between;
+    gap: 88px;
+    width: 1245px;
+    margin: 0 auto;
+}
+
+/* Левая колонка: текст и кнопка */
+.work__left {
+    width: 458px;
+    flex-shrink: 0;
+}
+
+/* Правая колонка: адрес и карта */
+.work__right {
+    width: 699px;
+    flex-shrink: 0;
+}
+
+/* Заголовки: «Как устроена работа», «Хочешь узнать подробности?», «Адрес:» */
+.work__title {
+    margin: 0 0 24px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Заголовок «Адрес:» */
+.work__title--address {
+    margin: 0 0 16px;
+}
+
+/* Заголовок «Хочешь узнать подробности?» */
+.work__title--invite {
+    margin: 0 0 16px;
+}
+
+.label-bold {
+    font-weight: 500;
+}
+
+/* Список: три пункта «иконка + текст» */
+.work__list {
+    display: flex;
+    flex-direction: column;
+    width: 414px;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    margin-bottom: 64px;
+}
+
+.work__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.work__item--top {
+    align-items: flex-start;
+}
+
+/* Иконка */
+.work__icon {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+/* Текст */
+.work__text {
+    margin: 0;
+    line-height: 1.15;
+}
+
+.work__text--schedule {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+.work__invite-text {
+    margin: 0 0 24px;
+    line-height: 1.15;
+}
+
+/* Кнопка */
+.work__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 444px;
+    height: 60px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #ffffff;
+    background-color: #ad83ff;
+    text-decoration: none;
+}
+
+.work__button:hover {
+    background-color: #9b6fff;
+}
+
+/* Адрес */
+.work__address {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 24px;
+}
+
+.work__pin {
+    width: 22.87px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+/* Карта */
+.map-container {
+    width: 699px;
+    height: 457px;
+    background-color: #e5e5e5;
+    overflow: hidden;
+}
+
+.map-container>iframe,
+.map-container>img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: cover;
+    display: block;
+}
+
+/* ВЕРСИЯ ДЛЯ ПЛАНШЕТА */
+@media (max-width: 1200px) {
+
+    /* Содержимое блока */
+    .work__container {
+        max-width: 1006px;
+        width: auto;
+        gap: 72px;
+        padding: 0 87px;
+    }
+
+
+    /* Правая колонка: адрес и карта */
+    .work__right {
+        width: 476px;
+    }
+
+    .map-container {
+        width: 476px;
+        height: 311px;
+    }
+
+}
+
+/* ВЕРСИЯ ДЛЯ УЗКИХ ПЛАНШЕТОВ */
+@media (max-width: 850px) {
+
+    /* Содержимое блока */
+    .work__container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 56px;
+        max-width: 696px;
+        padding: 0 24px;
+    }
+
+    /* Левая колонка */
+    .work__left {
+        width: 100%;
+    }
+
+    /* Правая колонка */
+    .work__right {
+        width: 100%;
+    }
+
+    /* Список: три пункта «иконка + текст» */
+    .work__list {
+        width: 608px;
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .work__text br {
+        display: none;
+    }
+
+    .work__text {
+        max-width: 100%;
+    }
+
+    /* Карта */
+    .map-container {
+        width: 100%;
+        height: 455px;
+    }
+}
+
+/* ВЕРСИЯ ДЛЯ ТЕЛЕФОНА */
+@media (max-width: 480px) {
+
+    .work {
+        font-size: 16px;
+    }
+
+    /* Содержимое блока */
+    .work__container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
+        width: auto;
+        padding: 0 16px;
+    }
+
+    .work__title {
+        font-size: 20px;
+    }
+
+    /* Левая колонка */
+    .work__left {
+        width: 100%;
+    }
+
+    /* Правая колонка */
+    .work__right {
+        width: 100%;
+    }
+
+    .work__title--invite {
+        margin: 0 0 8px;
+    }
+
+    .work__invite-text {
+        margin: 0 0 16px;
+    }
+
+    /* Список: три пункта «иконка + текст» */
+    .work__list {
+        width: 100%;
+        margin-bottom: 32px;
+    }
+
+    .work__item {
+        gap: 8px;
+    }
+
+    .work__text br {
+        display: none;
+    }
+
+    .work__text {
+        max-width: 100%;
+    }
+
+    .work__button {
+        width: 100%;
+    }
+
+    .work__address {
+        gap: 8px;
+        margin-bottom: 8px;
+    }
+
+    .work__pin {
+        width: 17px;
+        height: 24px;
+    }
+
+    /* Карта */
+    .map-container {
+        width: 100%;
+        height: 234px;
+    }
+}
