@@ -35,7 +35,10 @@ body {
     display: flex;
     justify-content: space-between;
     gap: 88px;
-    width: 1245px;
+    max-width: 1245px;
+    width: 100%;
+    padding: 0 97px;
+    box-sizing: border-box;
     margin: 0 auto;
 }
 
