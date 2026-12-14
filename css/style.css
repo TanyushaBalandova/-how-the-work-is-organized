@@ -36,10 +36,8 @@ body {
     justify-content: space-between;
     gap: 88px;
     max-width: 1245px;
-    width: 100%;
-    padding: 0 97px;
-    box-sizing: border-box;
     margin: 0 auto;
+    padding: 0 20px;
 }
 
 /* Левая колонка: текст и кнопка */
@@ -51,7 +49,8 @@ body {
 /* Правая колонка: адрес и карта */
 .work__right {
     width: 699px;
-    flex-shrink: 0;
+    flex-shrink: 1;
+    min-width: 0;
 }
 
 /* Заголовки: «Как устроена работа», «Хочешь узнать подробности?», «Адрес:» */
@@ -158,6 +157,7 @@ body {
 /* Карта */
 .map-container {
     width: 699px;
+    max-width: 100%;
     height: 457px;
     background-color: #e5e5e5;
     overflow: hidden;
@@ -195,9 +195,19 @@ body {
     }
 
 }
+/* ВЕРСИЯ ДЛЯ ПЛАНШЕТА УЖЕ 1180px */
+@media (max-width: 1179px) {
+
+    /* Содержимое блока */
+    .work__container {
+        gap: 48px;
+        padding: 0 40px;
+    }
+
+}
 
 /* ВЕРСИЯ ДЛЯ УЗКИХ ПЛАНШЕТОВ */
-@media (max-width: 850px) {
+@media (max-width: 960px) {
 
     /* Содержимое блока */
     .work__container {
