@@ -20,7 +20,7 @@ body {
     margin: 0;
     font-family: 'Ony One', sans-serif;
     font-weight: 400;
-    color: #333333;
+    color:#313332;;
     background-color: #ffffff;
 }
 
@@ -209,6 +209,7 @@ body {
 /* ВЕРСИЯ ДЛЯ УЗКИХ ПЛАНШЕТОВ */
 @media (max-width: 960px) {
 
+
     /* Содержимое блока */
     .work__container {
         display: flex;
@@ -310,6 +311,7 @@ body {
 
     .work__button {
         width: 100%;
+        font-size: 16px;
     }
 
     .work__address {
